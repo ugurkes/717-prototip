@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>717 Grup — Öncesi / Sonrası Kıyas</title>
+<meta name="description" content="Mevcut sitenin klonu ile yenilenmiş UX versiyonunun karşılaştırması.">
+<link rel="icon" href="assets/img/logo.svg">
+<script>document.documentElement.className+=' js'</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .lp{background:
+      radial-gradient(900px 460px at 15% -10%,rgba(106,13,173,.18),transparent 60%),
+      radial-gradient(760px 420px at 88% 6%,rgba(255,122,0,.10),transparent 58%),
+      var(--navy-900);
+    color:#fff;min-height:100vh;display:flex;flex-direction:column}
+  .lp .wrap{flex:1;display:flex;flex-direction:column;justify-content:center;
+    padding-block:clamp(2.5rem,7vw,4.5rem)}
+  .lp .brand__mark{width:84px;color:#fff}
+  .lp h1{color:#fff;margin-top:var(--s3)}
+  .lp .lead{color:rgba(255,255,255,.72);max-width:62ch;margin-top:var(--s3)}
+  .lp .eyebrow{color:#c49bf0}
+  .picks{display:grid;gap:var(--s3);margin-top:var(--s5);
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+  .pick{display:block;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);
+    border-radius:var(--radius-lg);padding:var(--s4);color:#fff;
+    transition:transform .22s var(--ease),background .22s,border-color .22s}
+  .pick:hover{transform:translateY(-5px);background:rgba(255,255,255,.09);
+    border-color:rgba(255,255,255,.3);color:#fff}
+  .pick__tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.75rem;font-weight:700;
+    letter-spacing:.14em;text-transform:uppercase}
+  .pick__tag i{width:9px;height:9px;border-radius:50%;display:block}
+  .pick h2{font-size:1.5rem;font-weight:700;letter-spacing:-.025em;margin-top:var(--s2);color:#fff}
+  .pick p{margin-top:.6rem;font-size:.9375rem;color:rgba(255,255,255,.68);line-height:1.65}
+  .pick ul{margin-top:var(--s3);display:grid;gap:.5rem}
+  .pick li{position:relative;padding-left:1.4rem;font-size:.875rem;color:rgba(255,255,255,.72)}
+  .pick li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;
+    border-radius:50%;background:currentColor;opacity:.5}
+  .pick__go{margin-top:var(--s3);display:inline-flex;align-items:center;gap:.45rem;
+    font-weight:600;font-size:.9375rem}
+  .pick__go svg{width:16px;height:16px;transition:transform .2s var(--ease)}
+  .pick:hover .pick__go svg{transform:translateX(4px)}
+  .pages{margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid rgba(255,255,255,.12)}
+  .pages h3{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:rgba(255,255,255,.45);margin-bottom:var(--s2)}
+  .pages__grid{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+  .pages__row{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);
+    background:rgba(255,255,255,.04);border-radius:12px;padding:.7rem .9rem;font-size:.875rem}
+  .pages__row span{color:rgba(255,255,255,.8)}
+  .pages__row a{font-size:.8125rem;font-weight:600;padding:.25rem .6rem;border-radius:var(--radius-pill);
+    background:rgba(255,255,255,.1);color:#fff}
+  .pages__row a:hover{background:#fff;color:var(--navy-900)}
+  .lp__foot{border-top:1px solid rgba(255,255,255,.1);padding-block:var(--s3);
+    font-size:.8125rem;color:rgba(255,255,255,.45)}
+</style>
+</head>
+<body class="lp">
+<main>
+  <div class="wrap">
+    <span class="brand__mark"><svg viewBox="0 0 3000 1868" fill="currentColor" aria-hidden="true"><path d="M0 0h1381v84H0z"/><path d="M1277 0h104L108 1868H4z"/><path d="M1453 0h86v1331h-86z"/><path d="M1619 0h1381v84H1619z"/><path d="M2896 0h104L1727 1868h-104z"/></svg></span>
+
+    <p class="eyebrow" style="margin-top:var(--s4)">717 Grup · Web sitesi çalışması</p>
+    <h1 class="h1 balance">Öncesi ve sonrası</h1>
+    <p class="lead">Solda mevcut sitenin klonu, sağda yenilenmiş kullanıcı deneyimi. Her iki versiyon da aynı içeriği kullanır — değişen şey düzen, hiyerarşi ve etkileşim. Sayfaların üstündeki çubuktan iki hâl arasında tek tıkla geçebilirsiniz.</p>
+
+    <div class="picks">
+      <a class="pick" href="oncesi/index.html">
+        <span class="pick__tag"><i style="background:#f87171"></i> Öncesi</span>
+        <h2>Mevcut site</h2>
+        <p>Bugün yayında olan sitenin görsel klonu. Kusurlar dahil olduğu gibi korunmuştur.</p>
+        <ul>
+          <li>Güven sinyali yok: rakam, referans, SSS bulunmuyor</li>
+          <li>İletişim sayfasında formun yerinde boş blok</li>
+          <li>Mobilde başlık taşıyor, menü kontrolü görünmüyor</li>
+          <li>Sayfa dili <code>en</code>, meta açıklamalar aynı</li>
+        </ul>
+        <span class="pick__go">Klonu aç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="pick" href="sonrasi/index.html">
+        <span class="pick__tag"><i style="background:#34d399"></i> Sonrası</span>
+        <h2>Yenilenmiş deneyim</h2>
+        <p>Aynı içerik, baştan kurgulanmış akış ve etkileşimlerle.</p>
+        <ul>
+          <li>Anasayfa 9 bölüm: rakamlar, süreç, referans, SSS, kapanış CTA</li>
+          <li>Çözümlerde yapışkan içindekiler ve mikro-CTA'lar</li>
+          <li>Çalışan mobil menü, inline form doğrulama, KVKK onayı</li>
+          <li><code>lang="tr"</code>, sayfa başına özgün başlık ve açıklama</li>
+        </ul>
+        <span class="pick__go">Yeni sürümü aç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+
+    <div class="pages">
+      <h3>Sayfa sayfa karşılaştır</h3>
+      <div class="pages__grid">
+        <div class="pages__row"><span>Anasayfa</span><span><a href="oncesi/index.html">Öncesi</a> <a href="sonrasi/index.html">Sonrası</a></span></div>
+        <div class="pages__row"><span>Hakkımızda</span><span><a href="oncesi/hakkimizda.html">Öncesi</a> <a href="sonrasi/hakkimizda.html">Sonrası</a></span></div>
+        <div class="pages__row"><span>Çözümlerimiz</span><span><a href="oncesi/cozumlerimiz.html">Öncesi</a> <a href="sonrasi/cozumlerimiz.html">Sonrası</a></span></div>
+        <div class="pages__row"><span>İletişim</span><span><a href="oncesi/iletisim.html">Öncesi</a> <a href="sonrasi/iletisim.html">Sonrası</a></span></div>
+        <div class="pages__row"><span>KVKK</span><span><a href="oncesi/kvkk.html">Öncesi</a> <a href="sonrasi/kvkk.html">Sonrası</a></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap lp__foot">
+    <p>Görsel prototip · Form, WhatsApp ve backend bağlantıları yoktur. İçerik ve görseller 717 Bilişim Hiz. Tic. A.Ş.'ye aittir.</p>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 1868" role="img" aria-label="717">
+  <g fill="currentColor">
+    <!-- 7 (sol) -->
+    <path d="M0 0h1381v84H0z"/>
+    <path d="M1277 0h104L108 1868H4z"/>
+    <!-- 1 -->
+    <path d="M1453 0h86v1331h-86z"/>
+    <!-- 7 (sağ) -->
+    <path d="M1619 0h1381v84H1619z"/>
+    <path d="M2896 0h104L1727 1868h-104z"/>
+  </g>
+</svg>
